@@ -1,0 +1,20 @@
+[project]
+name = "agentic-ai-coding-agent"
+version = "0.1.0"
+description = "A command-line AI coding agent built with Gemini, based on the video tutorial."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "google-genai>=0.7.0",
+  "openai>=1.50.0",
+  "anthropic>=0.40.0",
+  "python-dotenv>=1.0.1",
+  "requests>=2.33.0",
+  "bs4>=0.0.2",
+]
+
+[project.scripts]
+agentic-coding-agent = "main:main"
+
+[tool.uv]
+package = false
